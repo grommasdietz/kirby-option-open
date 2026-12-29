@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types=1);
+declare(strict_types = 1);
 
 // Loads the plugin next to one that replaces a list field after it.
 use Kirby\Cms\App;
