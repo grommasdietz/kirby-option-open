@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types=1);
+declare(strict_types = 1);
 
 namespace GrommasDietz\Open\Tests\Integration;
 
@@ -54,7 +54,7 @@ final class FieldsTest extends TestCase
             $pipes
         );
         self::assertIsResource($process);
-        $output = (string) stream_get_contents($pipes[1]) . (string) stream_get_contents($pipes[2]);
+        $output = (string)stream_get_contents($pipes[1]) . (string)stream_get_contents($pipes[2]);
         proc_close($process);
 
         $this->assertSame([
